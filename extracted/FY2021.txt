@@ -1,0 +1,261 @@
+=== BALANCE_SHEET ===
+Created by EDGAR Online, Inc. |  |  | 
+CLOUDFLARE, INC. |  |  | 
+BALANCE_SHEET |  |  | 
+Form Type: 10-K |  |  | 
+Period End: Dec 31, 2021 |  |  | 
+Date Filed: Mar 01, 2022 |  |  | 
+Table Of Contents |  |  | 
+ | CLOUDFLARE, INC. |  | 
+ | CONSOLIDATED BALANCE SHEETS |  | 
+ | (in thousands, except par value) |  | 
+ |  | December 31, | 
+ |  | 2021.0 | 2020.0
+ | Assets |  | 
+ | Current assets: |  | 
+ | Cash and cash equivalents | 313777.0 | 108895.0
+ | Available-for-sale securities | 1508066.0 | 923201.0
+ | Accounts receivable, net | 95543.0 | 63499.0
+ | Contract assets | 6079.0 | 3538.0
+ | Restricted cash short-term | 2958.0 | 2591.0
+ | Prepaid expenses and other current assets | 29433.0 | 28230.0
+ | Total current assets | 1955856.0 | 1129954.0
+ | Property and equipment, net | 183736.0 | 123688.0
+ | Goodwill | 23530.0 | 17167.0
+ | Acquired intangible assets, net | 1254.0 | 2800.0
+ | Operating lease right-of-use assets | 130314.0 | 43148.0
+ | Deferred contract acquisition costs, noncurrent | 70320.0 | 44176.0
+ | Restricted cash | 4223.0 | 6660.0
+ | Other noncurrent assets | 2838.0 | 13058.0
+ | Total assets | 2372071.0 | 1380651.0
+ | Liabilities, Temporary Equity, and Stockholders' Equity |  | 
+ | Current liabilities: |  | 
+ | Accounts payable | 26086.0 | 14485.0
+ | Accrued expenses and other current liabilities | 38085.0 | 20217.0
+ | Accrued compensation | 65905.0 | 25410.0
+ | Operating lease liabilities | 25175.0 | 17717.0
+ | Liability for early exercise of unvested stock options | 4651.0 | 8603.0
+ | Deferred revenue | 116546.0 | 54945.0
+ | Current portion of convertible senior notes, net | 12117.0 | 0.0
+ | Total current liabilities | 288565.0 | 141377.0
+ | Convertible senior notes, net | 1146877.0 | 383275.0
+ | Operating lease liabilities, noncurrent | 109037.0 | 27309.0
+ | Deferred revenue, noncurrent | 4680.0 | 1891.0
+ | Other noncurrent liabilities | 7114.0 | 9859.0
+ | Total liabilities | 1556273.0 | 563711.0
+ | Commitments and contingencies (Note 8) |  | 
+ | Temporary equity, convertible senior notes | 4439.0 | 0.0
+ | Stockholders' Equity |  | 
+ | Class A common stock; $0.001 par value; 2,250,000 shares |  | 
+ | authorized as of December 31, 2021 and 2020; 277,708 and 249,401 |  | 
+ | shares issued and outstanding as of December 31, 2021 and 2020, |  | 
+ | respectively | 277.0 | 249.0
+ | Class B common stock; $0.001 par value; 315,000 shares authorized |  | 
+ | as of December 31, 2021 and 2020; 45,904 and 59,239 shares issued |  | 
+ | and outstanding as of December 31, 2021 and 2020, respectively | 44.0 | 55.0
+ | Additional paid-in capital | 1494512.0 | 1236993.0
+ | Accumulated deficit | -680829.0 | -420520.0
+ | Accumulated other comprehensive income (loss) | -2645.0 | 163.0
+ | Total stockholders' equity | 811359.0 | 816940.0
+ | Total liabilities, temporary equity and stockholders' equity | 2372071.0 | 1380651.0
+
+=== INCOME_STATEMENT ===
+Created by EDGAR Online, Inc. |  |  |  | 
+CLOUDFLARE, INC. |  |  |  | 
+INCOME_STATEMENT |  |  |  | 
+Form Type: 10-K |  |  |  | 
+Period End: Dec 31, 2021 |  |  |  | 
+Date Filed: Mar 01, 2022 |  |  |  | 
+Table Of Contents |  |  |  | 
+ | CLOUDFLARE, INC. |  |  | 
+ | CONSOLIDATED STATEMENTS OF OPERATIONS |  |  | 
+ | (in thousands, except per share data) |  |  | 
+ |  |  | Year Ended December 31, | 
+ |  | 2021.0 | 2020.0 | 2019.0
+ | Revenue | 656426.0 | 431059.0 | 287022.0
+ | Cost of revenue | 147134.0 | 101055.0 | 63423.0
+ | Gross profit | 509292.0 | 330004.0 | 223599.0
+ | Operating expenses: |  |  | 
+ | Sales and marketing | 328065.0 | 217875.0 | 159298.0
+ | Research and development | 189408.0 | 127144.0 | 90669.0
+ | General and administrative | 119503.0 | 91753.0 | 81578.0
+ | Total operating expenses | 636976.0 | 436772.0 | 331545.0
+ | Loss from operations | -127684.0 | -106768.0 | -107946.0
+ | Non-operating income (expense): |  |  | 
+ | Interest income | 1970.0 | 6588.0 | 5787.0
+ | Interest expense | -49234.0 | -24964.0 | -1112.0
+ | Loss on extinguishment of debt | -72234.0 | 0.0 | 0.0
+ | Other income (expense), net | -794.0 | 171.0 | -1442.0
+ | Total non-operating income (expense), net | -120292.0 | -18205.0 | 3233.0
+ | Loss before income taxes | -247976.0 | -124973.0 | -104713.0
+ | Provision for (benefit from) income taxes | 12333.0 | -5603.0 | 1115.0
+ | Net loss | -260309.0 | -119370.0 | -105828.0
+ | Net loss per share attributable to common |  |  | 
+ | stockholders, basic and diluted | -0.83 | -0.4 | -0.72
+ | Weighted-average shares used in computing net loss |  |  | 
+ | per share attributable to common stockholders, basic |  |  | 
+ | and diluted | 312321.0 | 299774.0 | 146306.0
+
+=== CASH_FLOW ===
+Created by EDGAR Online, Inc. |  |  |  | 
+CLOUDFLARE, INC. |  |  |  | 
+CASH_FLOW |  |  |  | 
+Form Type: 10-K |  |  |  | 
+Period End: Dec 31, 2021 |  |  |  | 
+Date Filed: Mar 01, 2022 |  |  |  | 
+Table Of Contents |  |  |  | 
+ | CLOUDFLARE, INC. |  |  | 
+ | CONSOLIDATED STATEMENTS OF CASH FLOWS |  |  | 
+ | (in thousands) |  |  | 
+ |  |  | Year Ended December 31, | 
+ |  | 2021.0 | 2020.0 | 2019.0
+ | Cash Flows From Operating Activities |  |  | 
+ | Net loss | -260309.0 | -119370.0 | -105828.0
+ | Adjustments to reconcile net loss to cash used in |  |  | 
+ | operating activities: |  |  | 
+ | Depreciation and amortization expense | 66607.0 | 49387.0 | 29479.0
+ | Non-cash operating lease costs | 25091.0 | 19765.0 | 0.0
+ | Amortization of deferred contract acquisition costs | 29267.0 | 17324.0 | 10821.0
+ | Stock-based compensation expense | 90137.0 | 56334.0 | 36627.0
+ | Amortization of debt discount and issuance costs | 46174.0 | 21629.0 | 0.0
+ | Net accretion of discounts and amortization of | 8357.0 | 1642.0 | -1801.0
+ | premiums on available-for-sale securities |  |  | 
+ | Deferred income taxes | 8738.0 | -6145.0 | 370.0
+ | Provision for bad debt | 3804.0 | 3368.0 | 2488.0
+ | Loss on extinguishment of debt | 72234.0 | 0.0 | 0.0
+ | Exchange of convertible senior notes attributable to |  |  | 
+ | the accreted interest related to debt discount | -29353.0 | 0.0 | 0.0
+ | Change in fair value of redeemable convertible |  |  | 
+ | preferred stock warrant liability | 0.0 | 0.0 | 1517.0
+ | Other | 511.0 | 1.0 | 304.0
+ | Changes in operating assets and liabilities, net of |  |  | 
+ | effect of acquisitions: |  |  | 
+ | Accounts receivable, net | -35848.0 | -33000.0 | -11200.0
+ | Contract assets | -2541.0 | -1475.0 | -511.0
+ | Deferred contract acquisition costs | -55411.0 | -36315.0 | -20065.0
+ | Prepaid expenses and other current assets | -2395.0 | -11634.0 | -7621.0
+ | Other noncurrent assets | 1534.0 | -2268.0 | -1575.0
+ | Accounts payable | 2462.0 | 1690.0 | -1328.0
+ | Accrued expenses and other current liabilities | 58897.0 | 17075.0 | 12334.0
+ | Operating lease liabilities | -23071.0 | -20718.0 | 0.0
+ | Deferred revenue | 64390.0 | 25189.0 | 14610.0
+ | Other noncurrent liabilities | -4627.0 | 392.0 | 2462.0
+ | Net cash provided by (used in) operating activities | 64648.0 | -17129.0 | -38917.0
+ | Cash Flows From Investing Activities |  |  | 
+ | Purchases of property and equipment | -92986.0 | -56375.0 | -43289.0
+ | Capitalized internal-use software | -14752.0 | -18587.0 | -13990.0
+ | Cash paid for acquisitions, net of cash acquired | -5605.0 | -13941.0 | 0.0
+ | Purchases of available-for-sale securities | -1589265.0 | -1267015.0 | -537382.0
+ | Sales of available-for-sale securities | 25714.0 | 0.0 | 1978.0
+ | Maturities of available-for-sale securities | 967519.0 | 840248.0 | 174998.0
+ | Other investing activities | 53.0 | 397.0 | 44.0
+ | Net cash used in investing activities | -709322.0 | -515273.0 | -417641.0
+ | Cash Flows From Financing Activities |  |  | 
+ | Proceeds from initial public offering, net of |  |  | 
+ | underwriting discounts and commissions | 0.0 | 0.0 | 570544.0
+ | Gross proceeds from issuance of convertible senior | 1293750.0 | 575000.0 | 0.0
+ | notes |  |  | 
+ | Purchases of capped calls related to convertible | -86293.0 | -67333.0 | 0.0
+ | senior notes |  |  | 
+ | Cash consideration paid in exchange of convertible | -370647.0 | 0.0 | 0.0
+ | senior debt |  |  | 
+ | Cash paid for issuance costs on convertible senior | -19797.0 | -12542.0 | 0.0
+ | notes |  |  | 
+ | Proceeds from the exercise of stock options | 21385.0 | 7457.0 | 3058.0
+ | Proceeds from the early exercise of stock options | 115.0 | 241.0 | 2909.0
+ | Repurchases of unvested common stock | -189.0 | -157.0 | -283.0
+ | Payments on note payable | 0.0 | -200.0 | -255.0
+ | Proceeds from the issuance of common stock for | 14984.0 | 10923.0 | 0.0
+ | employee stock purchase plan |  |  | 
+ | Proceeds from build-to-suit lease financing | 0.0 | 0.0 | 63.0
+ | obligation drawdown |  |  | 
+ | Payments of deferred offering costs | 0.0 | 0.0 | -5268.0
+ | Payment of tax withholding obligation on RSU | -3634.0 | -8101.0 | 0.0
+ | settlement |  |  | 
+ | Payment of tax withholding obligation on common | 0.0 | -376.0 | 0.0
+ | stock issued under employee stock purchase plan |  |  | 
+ | Payment of indemnity holdback | -2188.0 | 0.0 | 0.0
+ | Net cash provided by financing activities | 847486.0 | 504912.0 | 570768.0
+
+=== STOCKHOLDERS_EQUITY ===
+Created by EDGAR Online, Inc. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+CLOUDFLARE, INC. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+STOCKHOLDERS_EQUITY |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Form Type: 10-K |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Period End: Dec 31, 2021 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Date Filed: Mar 01, 2022 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+Table Of Contents |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | CLOUDFLARE, INC. |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | CONSOLIDATED STATEMENTS OF REDEEMABLE CONVERTIBLE PREFERRED STOCK AND |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | STOCKHOLDERS' EQUITY (DEFICIT) |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | (in thousands) |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  |  |  | Accumulated |  | 
+ |  | Redeemable convertible |  |  |  |  |  |  |  |  | Additional |  |  | other |  | Total
+ |  | preferred stock |  |  | Class A common stock |  |  | Class B common stock |  |  | paid-in | Accumulated |  | comprehensive |  | stockholders'
+ |  | Shares | Amount |  | Shares |  | Amount | Shares | Amount |  | capital | deficit |  | income (loss) |  | equity (deficit)
+ | Balance as of December 31, 2018 | 165658.0 | 331521.0 |  | 0.0 |  | 0.0 | 91542.0 | 85.0 |  | 82345.0 | -195878.0 |  | -57.0 |  | -113505.0
+ | Issuance of common stock upon initial |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | public offering, net of underwriting |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | discounts and issuance costs | 0.0 | 0.0 |  | 40250.0 |  | 40.0 | 0.0 | 0.0 | 0.0 | 565001.0 | 0.0 |  | 0.0 | 0.0 | 565041.0
+ | Conversion of redeemable convertible |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | preferred stock to common stock up |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | initial public offering | -165658.0 | -331521.0 |  | 31381.0 |  | 31.0 | 134277.0 | 135.0 |  | 331355.0 | 0.0 |  | 0.0 |  | 331521.0
+ | Conversion of redeemable convertible |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | preferred stock warrants into common |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | stock warrants and issuance of common |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | stock upon exercise of stock warrants | 0.0 | 0.0 |  | 0.0 |  | 0.0 | 174.0 | 0.0 |  | 3135.0 | 0.0 |  | 0.0 |  | 3135.0
+ | Issuance of common stock in connection |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | with acquisition | 0.0 | 0.0 |  | 0.0 |  | 0.0 | 7.0 | 0.0 |  | 18.0 | 0.0 |  | 0.0 |  | 18.0
+ | Issuance of common stock upon exercise |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | of stock options | 0.0 | 0.0 |  | 27.0 |  | 1.0 | 1736.0 | 2.0 |  | 3055.0 | 0.0 |  | 0.0 |  | 3058.0
+ | Repurchases of unvested common stock | 0.0 | 0.0 |  | 0.0 |  | 0.0 | -123.0 | 0.0 |  | 0.0 | 0.0 |  | 0.0 |  | 0.0
+ | Issuance of common stock related to |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | early exercised stock options | 0.0 | 0.0 |  | 0.0 |  | 0.0 | 902.0 | 0.0 |  | 0.0 | 0.0 |  | 0.0 |  | 0.0
+ | Vesting of shares issued upon early |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | exercise of stock options | 0.0 | 0.0 |  | 0.0 |  | 0.0 | 0.0 | 0.0 |  | 3668.0 | 0.0 |  | 0.0 |  | 3668.0
+ | Conversion of Class B to Class A |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | common stock | 0.0 | 0.0 |  | 15414.0 |  | 15.0 | -15414.0 | -15.0 |  | 0.0 | 0.0 |  | 0.0 |  | 0.0
+ | Stock-based compensation | 0.0 | 0.0 |  | 0.0 |  | 0.0 | 0.0 | 0.0 |  | 38602.0 | 0.0 |  | 0.0 |  | 38602.0
+ | Net loss | 0.0 | 0.0 |  | 0.0 |  | 0.0 | 0.0 | 0.0 |  | 0.0 | -105828.0 |  | 0.0 |  | -105828.0
+ | Other comprehensive income | 0.0 | 0.0 |  | 0.0 |  | 0.0 | 0.0 | 0.0 |  | 0.0 | 0.0 |  | 118.0 |  | 118.0
+ | Balance as of December 31, 2019 | 0.0 | 0.0 |  | 87072.0 |  | 87.0 | 213101.0 | 207.0 |  | 1027179.0 | -301706.0 |  | 61.0 |  | 725828.0
+ | Cumulative effect adjustment from |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | issuance of ASC 842 | 0.0 | 0.0 |  | 0.0 |  | 0.0 | 0.0 | 0.0 |  | 0.0 | 556.0 |  | 0.0 |  | 556.0
+ | Issuance of common stock in connection |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | with acquisition | 0.0 | 0.0 | ccccccv | 107.0 |  | 0.0 | 0.0 | 0.0 |  | 1821.0 | 0.0 |  | 0.0 |  | 1821.0
+ | Issuance of unvested restricted Stock |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | in connection with acquisition | 0.0 | 0.0 |  | 841.0 |  | 0.0 | 0.0 | 0.0 |  | 0.0 | 0.0 |  | 0.0 |  | 0.0
+ | Issuance of common stock upon exercise |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | of stock options | 0.0 | 0.0 |  | 0.0 |  | 0.0 | 4351.0 | 4.0 |  | 7453.0 | 0.0 |  | 0.0 |  | 7457.0
+ | Repurchases of unvested common stock | 0.0 | 0.0 |  | -64.0 |  | 0.0 | 0.0 | 0.0 |  | 0.0 | 0.0 |  | 0.0 |  | 0.0
+ | Issuance of common stock related to |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | early exercised stock options | 0.0 | 0.0 |  |  |  | 0.0 | 100.0 | 0.0 |  | 0.0 | 0.0 |  | 0.0 |  | 0.0
+ | Vesting of shares issued upon early |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | exercise of stock options | 0.0 | 0.0 |  | 0.0 |  | 0.0 | 0.0 | 2.0 |  | 4742.0 | 0.0 |  | 0.0 |  | 4744.0
+ | Issuance of common stock related to |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | settlement of RSUs | 0.0 | 0.0 |  | 487.0 |  | 0.0 | 2446.0 | 3.0 |  | -3.0 | 0.0 |  | 0.0 |  | 0.0
+ | Tax withholding on RSU settlement | 0.0 | 0.0 |  | -10.0 |  |  | -418.0 |  |  | -8101.0 | 0.0 |  | 0.0 |  | -8101.0
+ | Conversion of Class B to Class A |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | common stock | 0.0 | 0.0 |  | 160341.0 |  | 161.0 | -160341.0 | -161.0 |  | 0.0 | 0.0 |  | 0.0 |  | 0.0
+ | Equity component of convertible senior |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | notes, net of issuance costs | 0.0 | 0.0 |  | 0.0 |  | 0.0 | 0.0 | 0.0 |  | 200812.0 | 0.0 |  | 0.0 |  | 200812.0
+ | Purchases of capped calls related to |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | convertible senior notes | 0.0 | 0.0 |  | 0.0 |  | 0.0 | 0.0 | 0.0 |  | -67333.0 | 0.0 |  | 0.0 |  | -67333.0
+ | Common stock issued under employee |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | stock purchase plan | 0.0 | 0.0 |  | 640.0 |  | 1.0 | 0.0 | 0.0 |  | 10923.0 | 0.0 |  | 0.0 |  | 10924.0
+ | Tax withholding on common stock issued |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | under employee stock purchase plan | 0.0 | 0.0 |  | -13.0 |  | 0.0 | 0.0 | 0.0 |  | -376.0 | 0.0 |  | 0.0 |  | -376.0
+ | Stock-based compensation | 0.0 | 0.0 |  | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 | 59876.0 | 0.0 |  | 0.0 |  | 59876.0
+ | Net loss | 0.0 | 0.0 |  | 0.0 |  | 0.0 | 0.0 | 0.0 |  | 0.0 | -119370.0 |  | 0.0 |  | -119370.0
+ | Other comprehensive income | 0.0 | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |  | 0.0 | 0.0 | 0.0 | 102.0 |  | 102.0
+ | Balance as of December 31, 2020 | 0.0 | 0.0 |  | 249401.0 |  | 249.0 | 59239.0 | 55.0 |  | 1236993.0 | -420520.0 |  | 163.0 |  | 816940.0
+ | Issuance of common stock in connection |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | with acquisition | 0.0 | 0.0 |  | 9.0 |  | 0.0 | 0.0 | 0.0 |  | 1565.0 | 0.0 |  | 0.0 |  | 1565.0
+ | Issuance of unvested restricted Stock |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | in connection with acquisition | 0.0 | 0.0 |  | 39.0 |  | 0.0 | 0.0 | 0.0 |  | 0.0 | 0.0 |  | 0.0 |  | 0.0
+ | Issuance of common stock upon exercise |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | of stock options | 0.0 | 0.0 |  | 686.0 |  | 1.0 | 3727.0 | 4.0 |  | 21381.0 | 0.0 |  | 0.0 |  | 21386.0
+ | Repurchases of unvested common stock | 0.0 | 0.0 |  | -75.0 |  | 0.0 | 0.0 |  |  | 0.0 | 0.0 |  | 0.0 |  | 0.0
+ | Issuance of common stock related to |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | early exercised stock options | 0.0 | 0.0 |  | 0.0 |  | 0.0 | 42.0 | 0.0 |  | 0.0 | 0.0 |  | 0.0 |  | 0.0
+
